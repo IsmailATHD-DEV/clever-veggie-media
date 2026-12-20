@@ -52,7 +52,39 @@ async function getJSON(path) {
   if (!r2.ok) throw new Error(r2.status);
   return r2.json();
 }
+// D-095l: no ?run → every video queued for today (and later), each with its own copy buttons. queue.json is rewritten
+// at every handoff (OneDrive or inbox), so the page and the fixed QR always show what is current.
+async function showQueue() {
+  let q = [];
+  try { q = await getJSON('queue.json'); } catch (e) { return false; }
+  const today = new Date().toLocaleDateString('sv-SE');
+  const todo = (q || []).filter(x => (x.for || '') >= today);
+  if (!todo.length) return false;
+  const day = f => f === today ? 'Today' : (f === new Date(Date.now() + 864e5).toLocaleDateString('sv-SE') ? 'Tomorrow' : f);
+  document.getElementById('app').outerHTML = `<div>
+    <h1>📅 To post</h1>
+    <div class="mute">${todo.length} video${todo.length > 1 ? 's' : ''} · updated ${esc((todo[0].sent_at || '').replace('T', ' ').slice(0, 16))}</div>
+    ${todo.map((x, i) => `<div style="border:1px solid var(--line);border-radius:14px;padding:12px;margin:14px 0">
+      <div class="mute">${esc(day(x.for))}${x.when ? ' · ' + esc(x.when) : ''} · ${esc(x.source === 'OneDrive' ? 'video in OneDrive → clever veggie today' : 'video in your TikTok inbox')}</div>
+      <h1>🎬 ${esc(x.cover || x.title)}</h1>
+      <div class="mute">${esc(x.title)} · run ${esc(x.run_id)}</div>
+      <button class="btn primary" data-i="${i}" data-k="description">1 · Copy the description</button>
+      <div class="cap">${esc(x.description)}</div>
+      ${x.pinned_comment ? `<button class="btn" data-i="${i}" data-k="pinned_comment">2 · Copy the pinned comment</button><div class="cap">${esc(x.pinned_comment)}</div>` : ''}
+    </div>`).join('')}
+    <ol class="steps">
+      <li>TikTok → <b>+</b> → <b>Upload</b> → the video (or open its inbox draft).</li>
+      <li>Paste the description · <b>More options → AI-generated content: ON</b>.</li>
+      <li><b>Edit cover</b> → slide to the <b>LAST frame</b> → Save → <b>Post</b>.</li>
+      <li>Open the posted video → paste the comment → long-press it → <b>Pin</b>.</li>
+    </ol>
+  </div>`;
+  document.querySelectorAll('[data-k]').forEach(b => b.onclick = e =>
+    copyText(todo[+b.dataset.i][b.dataset.k], e.target, b.dataset.k === 'description' ? 'paste it in TikTok' : 'paste it as a comment, then Pin'));
+  return true;
+}
 async function show(tries = 0) {
+  if (!run && tries === 0 && await showQueue()) return;
   let d, list = [];
   try {
     d = await getJSON(run ? `runs/${run}.json` : 'latest.json');
