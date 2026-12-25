@@ -65,7 +65,7 @@ async function showQueue() {
     <h1>📅 To post</h1>
     <div class="mute">${todo.length} video${todo.length > 1 ? 's' : ''} · updated ${esc((todo[0].sent_at || '').replace('T', ' ').slice(0, 16))}</div>
     ${todo.map((x, i) => `<div style="border:1px solid var(--line);border-radius:14px;padding:12px;margin:14px 0">
-      <div class="mute">${esc(day(x.for))}${x.when ? ' · ' + esc(x.when) : ''} · ${esc(x.source === 'OneDrive' ? 'video in OneDrive → clever veggie today' : 'video in your TikTok inbox')}</div>
+      <div class="mute">${esc(day(x.for))}${x.when ? ' · ' + esc(x.when) : ''} · ${esc(x.where || (x.source === 'OneDrive' ? 'video in OneDrive → clever veggie today' : 'video in your TikTok inbox'))}</div>
       <h1>🎬 ${esc(x.cover || x.title)}</h1>
       <div class="mute">${esc(x.title)} · run ${esc(x.run_id)}</div>
       <button class="btn primary" data-i="${i}" data-k="description">1 · Copy the description</button>
@@ -110,7 +110,7 @@ async function show(tries = 0) {
     </ol>
     <div class="warn">⚠️ AI-generated content ON for every video (TikTok strikes unlabelled AI).</div>
     ${d.pinned_comment ? `<button class="btn" id="cPin">2 · Copy the pinned comment</button><div class="cap">${esc(d.pinned_comment)}</div>` : ''}
-    ${others.length ? `<div class="mute" style="margin-top:18px">Other recent videos:</div>${others.map(x => `<a class="btn" href="?run=${encodeURIComponent(x.run_id)}">${esc(x.cover || x.title)} <span class="mute">· ${esc((x.sent_at || '').slice(5, 16).replace('T', ' '))}</span></a>`).join('')}` : ''}
+    ${others.length ? `<div class="mute" style="margin-top:18px">Other recent videos:</div>${others.map(x => `<a class="btn" href="?run=${encodeURIComponent(x.run_id)}">${x.posted ? '✅ ' : ''}${esc(x.cover || x.title)} <span class="mute">· ${esc((x.sent_at || '').slice(5, 16).replace('T', ' '))}</span></a>`).join('')}` : ''}
   </div>`;
   document.getElementById('cDesc').onclick = e => copyText(d.description, e.target, 'paste it in TikTok');
   if (d.pinned_comment) document.getElementById('cPin').onclick = e => copyText(d.pinned_comment, e.target, 'paste it as a comment, then Pin');
