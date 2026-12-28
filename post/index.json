@@ -1,5 +1,13 @@
 [
  {
+  "run_id": "2026-12-27_015",
+  "title": "You just stepped out of a plane",
+  "cover": "",
+  "description": "You step out at 4,000 metres. How far do you fall before this video ends? Real air drag, running in real time. Real footage, real physics. The voice is AI. #skydiving #freefall #physics #terminalvelocity #cleverveggie",
+  "pinned_comment": "If you jumped from twice as high, would you reach top speed any sooner? (Assumptions: belly-down skydiver, top speed 54 m/s ≈ 195 km/h, g = 9.81 m/s², exit at 4,000 m, parachute not opened during the fall. Footage: U.S. Army / Sgt. 1st Class Jeff VanWey and U.S. Air Force / Master Sgt. Hugo Delgado, public domain, no endorsement implied; 'Parachute opening' by SkydivePhoto, CC0; Angel Falls photo: Diego Delso, CC BY 3.0. The voice is AI.)",
+  "sent_at": "2026-12-28T02:04:55"
+ },
+ {
   "run_id": "2026-12-27_009",
   "title": "How far you moved while watching this",
   "cover": "",
@@ -55,13 +63,5 @@
   "pinned_comment": "Which hall would you sit in first: Dresden, Barcelona, Moscow or Paris? All photos are real, credits in the video. Only the voice is AI.",
   "sent_at": "2026-12-27T01:51:39",
   "posted": true
- },
- {
-  "run_id": "2026-12-27_002",
-  "title": "Guess what these strange bird beaks are actually for",
-  "cover": "Every beak has a job",
-  "description": "Real photos, real places. Only the voice is AI. Each strange beak is a tool, and the toucan's is a radiator. Photos and sources in the video. #birds #wildlife #nature #animals #cleverveggie",
-  "pinned_comment": "Which beak would you want: sword, horn or radiator? All photos are real, credits in the video. Only the voice is AI.",
-  "sent_at": "2026-12-27T01:51:36"
  }
 ]
