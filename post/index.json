@@ -1,5 +1,13 @@
 [
  {
+  "run_id": "2026-12-29_004",
+  "title": "Can your phone beat an earthquake?",
+  "cover": "",
+  "description": "An imagined quake 120 km from Los Angeles: two waves, one phone, true speeds in real time. Real footage of LA, real USGS numbers. The voice is AI. #earthquake #shakealert #losangeles #science #cleverveggie",
+  "pinned_comment": "If the quake started only 40 km away, would your phone still beat the shaking, and by how much? (An imagined quake, no real event. Warning wave (P) about 6 km/s, shaking wave (S) about 4 km/s, per USGS. For Ridgecrest 2019 the first alert went out 6.9 s after the quake started, so about 7 s here, and that time differs from quake to quake. Footage: Aerial views of Downtown Los Angeles, Wikimedia Commons, CC BY 3.0. The voice is AI.)",
+  "sent_at": "2026-12-29T15:40:56"
+ },
+ {
   "run_id": "2026-12-29_003",
   "title": "Could a sloth catch a Mars rover?",
   "cover": "",
@@ -60,13 +68,5 @@
   "pinned_comment": "How long until the water would touch the Space Station, 400 km up? (Average flow of all rivers: 1.18 million m³ a second; pitch 105 × 68 m; walls that never break. Footage: Lukas Beck CC BY 4.0, Adam Fish CC BY 3.0, CSU/CIRA & NOAA. The voice is AI.)",
   "sent_at": "2026-12-28T02:02:20",
   "posted": true
- },
- {
-  "run_id": "2026-12-27_007",
-  "title": "Fear of escalators: from a hotel lobby to 105 m down",
-  "cover": "Fear of escalators: 105 m",
-  "description": "Real photos, real places. Only the voice is AI. Eight escalators, one question: where do you step off? Photos and sources in the video. #fearofescalators #phobiatest #escalator #metro #cleverveggie",
-  "pinned_comment": "Which level would you step off at? Just the number. All photos are real, credits in the video. Only the voice is AI.",
-  "sent_at": "2026-12-27T13:55:47"
  }
 ]
