@@ -1,5 +1,13 @@
 [
  {
+  "run_id": "2026-12-30_005",
+  "title": "Don't blink for 30 seconds",
+  "cover": "",
+  "description": "A staring contest with somebody who never gives up. How long did you last? Tell us the second. Real measured averages, running in real time. The voice is AI. #challenge #dontblink #eyes #science #cleverveggie",
+  "pinned_comment": "Be honest: at which second did you blink? (Averages: adults at rest about 15 blinks a minute, so every 4 seconds; babies one blink every 21.6 seconds; the youngest babies about 2 a minute. People differ a lot. The voice is AI.)",
+  "sent_at": "2026-12-30T16:21:46"
+ },
+ {
   "run_id": "2026-12-30_002",
   "title": "Thirty seconds before the dinosaurs were gone",
   "cover": "",
@@ -58,15 +66,6 @@
   "description": "A typical American fire engine's whole tank, big gun wide open, in real time. Real numbers, real footage. The voice is AI. #firefighter #fireengine #realtime #howlong #cleverveggie",
   "pinned_comment": "If the crew never found a hydrant, how many engines would one burning house need? (Assumptions: a typical American engine with a 500-gallon tank = 1,893 litres; big gun at 1,000 gallons a minute = 63.1 litres a second; a bathtub = 150 litres. Footage: McKinney fire truck, CC0; US Forest Service, Los Angeles fires 2025, public domain; 45th Civil Engineer Squadron, public domain. The voice is AI.)",
   "sent_at": "2026-12-28T15:03:27",
-  "posted": true
- },
- {
-  "run_id": "2026-12-27_015",
-  "title": "You just stepped out of a plane",
-  "cover": "",
-  "description": "You step out at 4,000 metres. How far do you fall before this video ends? Real air drag, running in real time. Real footage, real physics. The voice is AI. #skydiving #freefall #physics #terminalvelocity #cleverveggie",
-  "pinned_comment": "If you jumped from twice as high, would you reach top speed any sooner? (Assumptions: belly-down skydiver, top speed 54 m/s ≈ 195 km/h, g = 9.81 m/s², exit at 4,000 m, parachute not opened during the fall. Footage: U.S. Army / Sgt. 1st Class Jeff VanWey and U.S. Air Force / Master Sgt. Hugo Delgado, public domain, no endorsement implied; 'Parachute opening' by SkydivePhoto, CC0; Angel Falls photo: Diego Delso, CC BY 3.0. The voice is AI.)",
-  "sent_at": "2026-12-28T02:09:19",
   "posted": true
  }
 ]
