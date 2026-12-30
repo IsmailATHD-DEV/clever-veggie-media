@@ -1,5 +1,13 @@
 [
  {
+  "run_id": "2026-12-30_002",
+  "title": "Thirty seconds before the dinosaurs were gone",
+  "cover": "",
+  "description": "The last thirty seconds before the rock that ended the dinosaurs hit the sea. True size, true speed, running in real time. The voice is AI. #dinosaurs #asteroid #space #science #cleverveggie",
+  "pinned_comment": "Would you have looked up? (Assumptions: about 20 km/s at about 60°, so about 17.3 km/s straight down; the rock was 10 to 15 km wide, drawn as 12; airliners at 11 km; Space Station at about 420 km; edge of space at 100 km. The shore is a drawing. The voice is AI.)",
+  "sent_at": "2026-12-30T16:19:25"
+ },
+ {
   "run_id": "2026-12-30_001",
   "title": "How many mothers back to the pyramids?",
   "cover": "",
@@ -59,15 +67,6 @@
   "description": "You step out at 4,000 metres. How far do you fall before this video ends? Real air drag, running in real time. Real footage, real physics. The voice is AI. #skydiving #freefall #physics #terminalvelocity #cleverveggie",
   "pinned_comment": "If you jumped from twice as high, would you reach top speed any sooner? (Assumptions: belly-down skydiver, top speed 54 m/s ≈ 195 km/h, g = 9.81 m/s², exit at 4,000 m, parachute not opened during the fall. Footage: U.S. Army / Sgt. 1st Class Jeff VanWey and U.S. Air Force / Master Sgt. Hugo Delgado, public domain, no endorsement implied; 'Parachute opening' by SkydivePhoto, CC0; Angel Falls photo: Diego Delso, CC BY 3.0. The voice is AI.)",
   "sent_at": "2026-12-28T02:09:19",
-  "posted": true
- },
- {
-  "run_id": "2026-12-27_009",
-  "title": "How far you moved while watching this",
-  "cover": "",
-  "description": "Sit still and watch the line. It moves at your real speed, on a real map. Real data, real footage (the galaxy is a NASA animation). The voice is AI. #space #earth #howfast #milkyway #cleverveggie",
-  "pinned_comment": "Where would you be after 60 seconds? Pick a city about 13,800 km from London. (Average speeds: 29.78 km/s around the Sun, about 230 km/s around the galaxy, NASA StarChild. Footage: NASA; galaxy: NASA animation; stars: ESA/Hubble & NASA, E. Noyola, R. Cohen, CC BY 4.0. The voice is AI.)",
-  "sent_at": "2026-12-28T02:04:36",
   "posted": true
  }
 ]
