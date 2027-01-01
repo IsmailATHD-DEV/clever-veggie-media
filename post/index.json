@@ -1,5 +1,13 @@
 [
  {
+  "run_id": "2026-12-31_012",
+  "title": "Text your mum from Mars. Watch it travel.",
+  "cover": "",
+  "description": "You send 'hi mum' from Mars and follow the text at the speed of light, in real time. Watch how far it gets before the video ends. Real NASA footage, true speed of light. The voice is AI. #mars #space #speedoflight #nasa #cleverveggie",
+  "pinned_comment": "If Mum replies the moment her phone buzzes, how long after you hit Send do you read her answer? (Mars at its closest, 2003: about 55.76 million km. Light at 299,792 km/s takes about 3 min 6 s one way. Moon at 384,400 km. In the 30 s the clock runs, the text covers 8,993,760 km, about 16 % of the way. Footage: NASA/JPL-Caltech, Curiosity panoramas and Perseverance landing, and 'Seeing Earth as Only NASA Can', all public domain. The voice is AI.)",
+  "sent_at": "2027-01-01T11:18:13"
+ },
+ {
   "run_id": "2026-12-31_006",
   "title": "Can this lightning reach you?",
   "cover": "",
@@ -58,15 +66,6 @@
   "description": "How many mothers stand between you and the pyramids? Count them, hand in hand, in real time. Real history, real numbers. The voice is AI. #history #ancestors #egypt #pyramids #cleverveggie",
   "pinned_comment": "How many mothers back would it take to reach the first farmers, about 10,000 years ago? (Mothers were about 23.2 years old on average over 250,000 years, Wang et al. 2023. The line grows by 6.6 mothers a second. Dates are rounded. The plane is an A321neo with up to 244 seats: you plus 198 mothers leave 45 free. The voice is AI.)",
   "sent_at": "2026-12-30T16:15:10",
-  "posted": true
- },
- {
-  "run_id": "2026-12-29_004",
-  "title": "Can your phone beat an earthquake?",
-  "cover": "",
-  "description": "An imagined quake 120 km from Los Angeles: two waves, one phone, true speeds in real time. Real footage of LA, real USGS numbers. The voice is AI. #earthquake #shakealert #losangeles #science #cleverveggie",
-  "pinned_comment": "If the quake started only 40 km away, would your phone still beat the shaking, and by how much? (An imagined quake, no real event. Warning wave (P) about 6 km/s, shaking wave (S) about 4 km/s, per USGS. For Ridgecrest 2019 the first alert went out 6.9 s after the quake started, so about 7 s here, and that time differs from quake to quake. Footage: Aerial views of Downtown Los Angeles, Wikimedia Commons, CC BY 3.0. The voice is AI.)",
-  "sent_at": "2026-12-29T15:42:49",
   "posted": true
  }
 ]
